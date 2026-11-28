@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | AJ Marine Pro</title>
+    <meta name="description" content="Contact AJ Marine Pro for professional marine solutions, ship maintenance quotes, or general inquiries.">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="nav-logo">
+            <i class="fas fa-ship"></i> AJ Marine<span>Pro</span>
+        </a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+        <div class="mobile-menu-btn">
+            <i class="fas fa-bars"></i>
+        </div>
+    </header>
+
+    <div class="page-header" style="background-image: linear-gradient(rgba(5, 25, 55, 0.8), rgba(5, 25, 55, 0.8)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80')">
+        <div class="reveal">
+            <h1>Contact Us</h1>
+            <p>Get in Touch with our Maritime Experts</p>
+        </div>
+    </div>
+
+    <section class="section">
+        <div class="contact-container reveal">
+            <!-- Contact Info -->
+            <div class="contact-info">
+                <h2 class="section-title">Contact Information</h2>
+                <p style="margin-bottom: 2rem;">If you have any questions regarding our services, need a quote for ship maintenance, or want to partner with us, feel free to reach out.</p>
+                
+                <div class="contact-info-item">
+                    <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div>
+                        <h3>Our Location</h3>
+                        <p>124 Marine Drive, Oceanview Port, NY 10001, United States</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                    <div>
+                        <h3>Email Address</h3>
+                        <p>info@ajmarinepro.com<br>support@ajmarinepro.com</p>
+                    </div>
+                </div>
+                <div class="contact-info-item">
+                    <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div>
+                        <h3>Phone & WhatsApp</h3>
+                        <p>+1 (555) 123-4567<br>+1 (555) 987-6543</p>
+                    </div>
+                </div>
+                
+                <div class="social-links" style="margin-top: 2rem;">
+                    <a href="#" style="background: var(--primary-color); color: white;"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" style="background: var(--primary-color); color: white;"><i class="fab fa-twitter"></i></a>
+                    <a href="#" style="background: var(--primary-color); color: white;"><i class="fab fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="contact-form-wrapper">
+                <h2 class="section-title">Send a Message</h2>
+                <form action="#" method="POST" onsubmit="event.preventDefault(); alert('Thank you for reaching out! Your message has been sent successfully.');">
+                    <div class="form-group">
+                        <label for="name" style="display:none;">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email" style="display:none;">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Your Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject" style="display:none;">Subject</label>
+                        <input type="text" id="subject" name="subject" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message" style="display:none;">Message</label>
+                        <textarea id="message" name="message" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message <i class="fas fa-paper-plane" style="margin-left: 10px;"></i></button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Google Maps -->
+        <div class="map-container reveal">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.119763973046!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2s!4v1683884392471!5m2!1sen!2s" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AJ Marine Pro. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/15551234567" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
